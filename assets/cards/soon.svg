@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 190" width="600" height="190" role="img" aria-label="Next project: hatching soon">
+
+  <style>
+    text { font-family: "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif; }
+    .dot { animation: pulse 1.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes pulse { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: .35; transform: scale(.7); } }
+    .leaf { transform-box: fill-box; transform-origin: 0% 50%; animation: rustle 5s ease-in-out infinite; }
+    @keyframes rustle { 0%,100% { transform: rotate(0deg); } 50% { transform: rotate(-6deg); } }
+    .wobble { transform-box: fill-box; transform-origin: 50% 100%; animation: wobble 2.4s ease-in-out infinite; }
+    @keyframes wobble { 0%,60%,100% { transform: rotate(0deg); } 70% { transform: rotate(-8deg); } 80% { transform: rotate(8deg); } 90% { transform: rotate(-4deg); } }
+  </style>
+  <rect x=".5" y=".5" width="599" height="189" rx="16" fill="#0b2e22" stroke="#2a9d8f" stroke-opacity=".55" stroke-dasharray="8 6"/>
+  <g transform="translate(70,40)">
+    <ellipse cx="40" cy="104" rx="56" ry="10" fill="#14392b"/>
+    <g class="wobble">
+      <path d="M40 0 C 70 0, 84 50, 80 76 C 76 100, 60 106, 40 106 C 20 106, 4 100, 0 76 C -4 50, 10 0, 40 0 Z" fill="#fdf6ec"/>
+      <g fill="#ffd166"><circle cx="26" cy="40" r="5"/><circle cx="52" cy="62" r="6"/><circle cx="30" cy="80" r="4"/><circle cx="58" cy="30" r="3.5"/></g>
+      <path d="M12 58 L 26 50 L 34 60 L 46 48 L 56 58 L 68 52" fill="none" stroke="#7a4f2a" stroke-width="2.5" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <text x="200" y="84" font-size="26" font-weight="700" fill="#f1faee">Next project</text>
+  <text x="200" y="116" font-size="15" fill="#b7d3c6">Hatching soon. Follow along to see what comes out.</text>
+</svg>

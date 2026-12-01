@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 190" width="600" height="190" role="img" aria-label="Snip: URL shortener with click analytics: React frontend, FastAPI API and a Postgres database.">
+
+  <style>
+    text { font-family: "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif; }
+    .dot { animation: pulse 1.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes pulse { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: .35; transform: scale(.7); } }
+    .leaf { transform-box: fill-box; transform-origin: 0% 50%; animation: rustle 5s ease-in-out infinite; }
+    @keyframes rustle { 0%,100% { transform: rotate(0deg); } 50% { transform: rotate(-6deg); } }
+    .wobble { transform-box: fill-box; transform-origin: 50% 100%; animation: wobble 2.4s ease-in-out infinite; }
+    @keyframes wobble { 0%,60%,100% { transform: rotate(0deg); } 70% { transform: rotate(-8deg); } 80% { transform: rotate(8deg); } 90% { transform: rotate(-4deg); } }
+  </style>
+  <rect x=".5" y=".5" width="599" height="189" rx="16" fill="#0b2e22" stroke="#2a9d8f" stroke-opacity=".55"/>
+  <clipPath id="c"><rect width="600" height="190" rx="16"/></clipPath>
+  <g clip-path="url(#c)">
+  <g class="leaf" fill="#1f6b46">
+    <path d="M600 0 C 560 10, 520 40, 510 80 C 540 60, 570 50, 600 52 Z"/>
+    <path d="M600 30 C 575 40, 555 62, 552 92 C 570 78, 586 72, 600 74 Z" fill="#2d8a5a"/>
+  </g></g>
+  <text x="28" y="48" font-size="26" font-weight="700" fill="#f1faee">Snip</text>
+  <rect x="100" y="28" width="52" height="24" rx="12" fill="#e63946" fill-opacity=".15" stroke="#e63946" stroke-opacity=".7"/>
+  <circle class="dot" cx="112" cy="40" r="4" fill="#e63946"/>
+  <text x="122" y="45" font-size="12" font-weight="700" fill="#ffb3b9" letter-spacing=".5">LIVE</text>
+  <text y="86" font-size="15" fill="#b7d3c6"><tspan x="28" dy="0">URL shortener with click analytics: React frontend,</tspan><tspan x="28" dy="22">FastAPI API and a Postgres database.</tspan></text>
+  <rect x="28" y="136" width="53" height="26" rx="13" fill="#14392b" stroke="#2a9d8f" stroke-opacity=".6"/><text x="54.5" y="154" font-size="13" fill="#b7e4c7" text-anchor="middle">React</text><rect x="89" y="136" width="67" height="26" rx="13" fill="#14392b" stroke="#2a9d8f" stroke-opacity=".6"/><text x="122.5" y="154" font-size="13" fill="#b7e4c7" text-anchor="middle">FastAPI</text><rect x="164" y="136" width="75" height="26" rx="13" fill="#14392b" stroke="#2a9d8f" stroke-opacity=".6"/><text x="201.5" y="154" font-size="13" fill="#b7e4c7" text-anchor="middle">Supabase</text><rect x="247" y="136" width="60" height="26" rx="13" fill="#14392b" stroke="#2a9d8f" stroke-opacity=".6"/><text x="277.0" y="154" font-size="13" fill="#b7e4c7" text-anchor="middle">Render</text>
+</svg>
