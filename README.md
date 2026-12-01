@@ -18,8 +18,11 @@ I build full-stack web apps end to end: React frontends, Python APIs, real datab
 ### 🌿 Tech stack
 
 <img src="https://skillicons.dev/icons?i=ts,js,react,tailwind,vite,html,css&theme=dark&perline=7" alt="Frontend: TypeScript, JavaScript, React, Tailwind CSS, Vite, HTML, CSS" /><br />
-<img src="https://skillicons.dev/icons?i=python,fastapi,flask,mysql,postgres,supabase,java,kotlin&theme=dark&perline=8" alt="Backend and data: Python, FastAPI, Flask, MySQL, PostgreSQL, Supabase, Java, Kotlin" /><br />
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark&perline=4" alt="Tools: Git, GitHub, VS Code, Vercel" />
+<img src="https://skillicons.dev/icons?i=python,fastapi,flask,mysql,postgres,supabase&theme=dark&perline=6" alt="Backend and data: Python, FastAPI, Flask, MySQL, PostgreSQL, Supabase" /><br />
+<img src="https://skillicons.dev/icons?i=java,kotlin,androidstudio,dart,flutter,cpp&theme=dark&perline=6" alt="Mobile and other languages: Java, Kotlin, Android Studio, Dart, Flutter, C++" /><br />
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,idea,vercel&theme=dark&perline=6" alt="Tools: Git, GitHub, GitHub Actions, VS Code, IntelliJ IDEA, Vercel" />
+
+<sub>Also: Socket.IO · WebRTC · TanStack Query · SQLAlchemy · Render · TiDB Cloud</sub>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
