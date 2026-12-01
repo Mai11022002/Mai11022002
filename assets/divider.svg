@@ -4,6 +4,8 @@
     .grow { animation: grow 4s ease-in-out infinite; transform-box: fill-box; transform-origin: 0% 50%; }
     .grow.b { animation-delay: -2s; }
     @keyframes grow { 0%,100% { transform: scale(.85); } 50% { transform: scale(1.12); } }
+    .pulse { stroke-dasharray: 110; stroke-dashoffset: 110; animation: beat 2.4s ease-in-out infinite; }
+    @keyframes beat { 0% { stroke-dashoffset: 110; opacity: 1; } 45% { stroke-dashoffset: 0; opacity: 1; } 75%,100% { stroke-dashoffset: 0; opacity: 0; } }
   </style>
   <path d="M20 20 C 220 6, 380 34, 600 20 S 980 6, 1180 20" fill="none" stroke="#2f7a4f" stroke-width="3" stroke-linecap="round"/>
   <!-- Each leaf is placed by its outer group, so the animation on the inner shape can't move it -->
@@ -15,6 +17,8 @@
     <g transform="translate(900,13) rotate(-25)"><use class="grow" href="#l"/></g>
     <g transform="translate(1060,16) rotate(20)"><use class="grow b" href="#l"/></g>
   </g>
+  <!-- a heartbeat in the vine, a nod to medicine -->
+  <path class="pulse" d="M520 20 L 548 20 L 554 13 L 560 20 L 566 20 L 571 2 L 578 36 L 584 14 L 589 20 L 594 20" fill="none" stroke="#e63946" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
   <g transform="translate(600,20)">
     <circle r="7" fill="#e63946"/><circle r="3" fill="#ffd166"/>
   </g>

@@ -62,6 +62,14 @@
     .caret { animation: caret 1s step-end infinite; }
     @keyframes caret { 50% { opacity: 0; } }
 
+    /* medicine + chemistry hints */
+    .tongue { transform-box: fill-box; transform-origin: 0% 50%; animation: flick 4s ease-in-out infinite; }
+    @keyframes flick { 0%,80%,100% { transform: scaleX(0); } 84%,92% { transform: scaleX(1); } 88% { transform: scaleX(.6); } }
+    .molecule { animation: float 9s ease-in-out infinite; }
+    .molecule.b { animation-duration: 12s; animation-delay: -5s; }
+    .molecule.c { animation-duration: 10s; animation-delay: -2s; }
+    @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+
     text { font-family: "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif; }
     .mono text { font-family: "Cascadia Code", Consolas, "SFMono-Regular", Menlo, monospace; }
   </style>
@@ -109,6 +117,37 @@
         <g fill="#3f9e63" stroke="none"><use href="#leaf" transform="translate(690,30) rotate(140) scale(.4)"/><use href="#leaf" transform="translate(689,62) rotate(20) scale(.42)"/><use href="#leaf" transform="translate(690,92) rotate(110) scale(.46)"/></g></g>
       <g class="sway c"><path d="M1080 0 C 1084 26, 1074 50, 1080 70"/>
         <g fill="#3f9e63" stroke="none"><use href="#leaf" transform="translate(1080,34) rotate(40) scale(.4)"/><use href="#leaf" transform="translate(1080,70) rotate(160) scale(.44)"/></g></g>
+    </g>
+
+    <!-- a nod to medicine: the Rod of Asclepius, as a tree snake coiled on a bamboo staff -->
+    <g opacity=".55">
+      <rect x="776" y="56" width="8" height="250" rx="4" fill="#6b4a2b"/>
+      <g stroke="#4a2e17" stroke-width="2"><path d="M776 100 h8"/><path d="M776 170 h8"/><path d="M776 240 h8"/></g>
+      <path d="M780 290 C 756 280, 756 262, 780 254 C 804 246, 804 228, 780 220 C 756 212, 756 194, 780 186 C 804 178, 804 160, 780 152 C 760 145, 762 126, 782 118" fill="none" stroke="#52b788" stroke-width="7" stroke-linecap="round"/>
+      <path d="M780 290 C 756 280, 756 262, 780 254 C 804 246, 804 228, 780 220 C 756 212, 756 194, 780 186 C 804 178, 804 160, 780 152 C 760 145, 762 126, 782 118" fill="none" stroke="#b7e4c7" stroke-width="1.5" stroke-dasharray="2 6" stroke-linecap="round"/>
+      <!-- the staff passes in front at two crossings, so the snake looks wrapped around it -->
+      <rect x="776" y="244" width="8" height="20" fill="#6b4a2b"/>
+      <rect x="776" y="176" width="8" height="20" fill="#6b4a2b"/>
+      <ellipse cx="789" cy="111" rx="9" ry="6" transform="rotate(-40 789 111)" fill="#52b788"/>
+      <circle cx="791" cy="107" r="1.6" fill="#081f17"/>
+      <path class="tongue" d="M795 102 l9 -6 m-9 6 l10 -1" stroke="#e63946" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+    </g>
+
+    <!-- a nod to chemistry: faint aromatic rings drifting in the canopy -->
+    <g fill="none" stroke="#95d5b2" stroke-width="1.6" opacity=".32">
+      <g class="molecule"><g transform="translate(420,44)">
+        <polygon points="0,-13 11.26,-6.5 11.26,6.5 0,13 -11.26,6.5 -11.26,-6.5"/>
+        <polygon points="22.52,-13 33.78,-6.5 33.78,6.5 22.52,13 11.26,6.5 11.26,-6.5"/>
+        <circle r="6.5"/><circle cx="22.52" r="6.5"/>
+        <path d="M33.78 -6.5 L 42 -11"/><text x="43" y="-9" font-size="10" fill="#95d5b2" stroke="none">OH</text>
+      </g></g>
+      <g class="molecule b"><g transform="translate(880,40)">
+        <polygon points="0,-11 9.53,-5.5 9.53,5.5 0,11 -9.53,5.5 -9.53,-5.5"/><circle r="5.5"/>
+        <path d="M0 11 L 0 20"/><text x="-6" y="31" font-size="9" fill="#95d5b2" stroke="none">NH₂</text>
+      </g></g>
+      <g class="molecule c"><g transform="translate(300,262)">
+        <polygon points="0,-10 8.66,-5 8.66,5 0,10 -8.66,5 -8.66,-5"/><circle r="5"/>
+      </g></g>
     </g>
 
     <!-- fireflies -->
