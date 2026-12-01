@@ -39,10 +39,12 @@ I build full-stack web apps end to end: React frontends, Python APIs, real datab
 <img src="https://streak-stats.demolab.com?user=Mai11022002&hide_border=true&background=0b2e22&ring=e63946&fire=ffd166&currStreakNum=f1faee&currStreakLabel=ffd166&sideNums=f1faee&sideLabels=b7e4c7&dates=8fbfa8&stroke=2a9d8f" alt="GitHub contribution streak" />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mai11022002/Mai11022002/output/parrot-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mai11022002/Mai11022002/output/parrot-light.svg" />
-  <img src="https://raw.githubusercontent.com/Mai11022002/Mai11022002/output/parrot-dark.svg" width="100%" alt="A red snake, standing in for my parrot, snacking on my contribution graph" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mai11022002/Mai11022002/output/eggs-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mai11022002/Mai11022002/output/eggs-light.svg" />
+  <img src="https://raw.githubusercontent.com/Mai11022002/Mai11022002/output/eggs-dark.svg" width="100%" alt="My contribution graph drawn as eggs: every day with commits is an egg that hatches a baby parrot, and busier days hatch faster" />
 </picture>
+
+<sub>🥚 Every egg is a day I committed code. The busier the day, the brighter the egg and the faster the parrot hatches.</sub>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
