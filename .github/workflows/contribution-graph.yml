@@ -1,16 +1,22 @@
-# Redraws the contribution graph as hatching eggs: busier days hatch baby parrots faster.
-# Runs every day and whenever you push; the images go to the "output" branch, which the README reads.
+# Redraws the hatching-egg contribution graph and the streak card from live GitHub data.
+# Runs every hour (and whenever you push); the images go to the "output" branch, which the README reads.
+# GitHub runs schedules on a best-effort basis, so a run can start a little late.
 name: Contribution graph
 
 on:
   schedule:
-    - cron: "0 6 * * *"
+    - cron: "17 * * * *"   # every hour at :17 (on the hour is GitHub's busiest time, so runs get delayed)
   workflow_dispatch:
   push:
     branches: [main]
 
 permissions:
   contents: write
+
+# If a run is still going when the next one starts, keep only the newest
+concurrency:
+  group: profile-graphs
+  cancel-in-progress: true
 
 jobs:
   generate:
@@ -21,6 +27,11 @@ jobs:
 
       - name: Draw the egg graph
         run: python3 scripts/hatch_graph.py "${{ github.repository_owner }}" dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Draw the streak card
+        run: python3 scripts/streak_card.py "${{ github.repository_owner }}" dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
