@@ -8,80 +8,14 @@
     @keyframes rustle { 0%,100% { transform: rotate(0deg); } 50% { transform: rotate(-6deg); } }
     .wobble { transform-box: fill-box; transform-origin: 50% 100%; animation: wobble 2.4s ease-in-out infinite; }
     @keyframes wobble { 0%,60%,100% { transform: rotate(0deg); } 70% { transform: rotate(-8deg); } 80% { transform: rotate(8deg); } 90% { transform: rotate(-4deg); } }
-
-    /* "in construction" extras: swaying caution tape, and a hard-hat parrot hammering */
-    .tape { transform-box: view-box; transform-origin: 520px 58px; animation: sway 4s ease-in-out infinite; }
-    @keyframes sway { 0%,100% { transform: rotate(0deg); } 50% { transform: rotate(1.6deg); } }
-    .hammer { transform-box: view-box; transform-origin: 522px 150px; animation: hammer 1.2s ease-in infinite; }
-    @keyframes hammer { 0%,100% { transform: rotate(-38deg); } 45% { transform: rotate(-38deg); } 70% { transform: rotate(6deg); } 78% { transform: rotate(0deg); } }
-    .head { transform-box: fill-box; transform-origin: 40% 90%; animation: nod 1.2s ease-in-out infinite; }
-    @keyframes nod { 0%,45%,100% { transform: rotate(0deg); } 70% { transform: rotate(7deg); } }
-    .chip { animation: chip 1.2s ease-out infinite; }
-    @keyframes chip { 0%,65% { opacity: 0; transform: translate(0,0); } 72% { opacity: 1; } 100% { opacity: 0; transform: translate(8px,-10px); } }
   </style>
-  <defs>
-    <pattern id="hazard" width="14" height="6" patternUnits="userSpaceOnUse" patternTransform="skewX(-40)">
-      <rect width="14" height="6" fill="#111"/>
-      <rect width="7" height="6" fill="#ffd60a"/>
-    </pattern>
-  </defs>
   <rect x=".5" y=".5" width="599" height="189" rx="16" fill="#0b2e22" stroke="#2a9d8f" stroke-opacity=".55"/>
   <clipPath id="c"><rect width="600" height="190" rx="16"/></clipPath>
   <g clip-path="url(#c)">
   <g class="leaf" fill="#1f6b46">
     <path d="M600 0 C 560 10, 520 40, 510 80 C 540 60, 570 50, 600 52 Z"/>
     <path d="M600 30 C 575 40, 555 62, 552 92 C 570 78, 586 72, 600 74 Z" fill="#2d8a5a"/>
-  </g>
-
-  <!-- caution tape across the top-right corner -->
-  <g class="tape">
-    <g transform="translate(520 58) rotate(31)">
-      <rect x="-160" y="-14" width="320" height="28" fill="#ffd60a"/>
-      <rect x="-160" y="-14" width="320" height="5" fill="url(#hazard)"/>
-      <rect x="-160" y="9" width="320" height="5" fill="url(#hazard)"/>
-      <!-- centred on the part of the tape that's inside the card (the ends run off the edges) -->
-      <text x="-10" y="4.5" text-anchor="middle" font-size="12" font-weight="800" fill="#111" letter-spacing="1.5">IN CONSTRUCTION</text>
-    </g>
-  </g>
-
-  <!-- traffic cone -->
-  <g transform="translate(572 150)">
-    <path d="M0 0 L 10 0 L 18 34 L -8 34 Z" fill="#ff7b00"/>
-    <path d="M2.4 10 L 12.6 10 L 14 16 L 1 16 Z M-1 22 L 16 22 L 17.4 28 L -2.4 28 Z" fill="#fdf6ec"/>
-    <rect x="-12" y="33" width="34" height="5" rx="2" fill="#c85a00"/>
-  </g>
-
-  <!-- the plank the parrot is hammering -->
-  <rect x="532" y="164" width="34" height="9" rx="2" fill="#a0703f"/>
-  <circle cx="546" cy="166" r="1.6" fill="#5c3d22"/>
-  <path class="chip" d="M548 160 l4 -4 2 3 z" fill="#ffd60a"/>
-
-  <!-- hard-hat parrot -->
-  <g>
-    <path d="M497 172 C 502 190, 508 205, 512 212 C 506 196, 500 184, 492 174 Z" fill="#c1121f"/>
-    <path d="M503 172 C 512 188, 522 198, 528 204 C 520 192, 512 182, 500 172 Z" fill="#1d4ed8"/>
-    <ellipse cx="505" cy="150" rx="17" ry="27" transform="rotate(-10 505 150)" fill="#e63946"/>
-    <path d="M496 132 C 516 130, 524 150, 520 172 C 512 164, 500 152, 496 132 Z" fill="#ffd166"/>
-    <path d="M501 148 C 516 150, 523 162, 520 172 C 512 168, 504 160, 501 148 Z" fill="#2a9d8f"/>
-    <g fill="#6b7280"><rect x="496" y="174" width="4" height="9" rx="2"/><rect x="506" y="175" width="4" height="9" rx="2"/></g>
-    <g class="head">
-      <circle cx="512" cy="118" r="15" fill="#e63946"/>
-      <ellipse cx="519" cy="120" rx="8" ry="9" fill="#fdf6ec"/>
-      <circle cx="518" cy="117" r="2.8" fill="#111"/><circle cx="519" cy="116" r="1" fill="#fff"/>
-      <path d="M524 114 C 538 112, 540 128, 530 134 C 529 127, 527 124, 522 124 Z" fill="#f1e3c8"/>
-      <path d="M522 124 C 527 125, 529 128, 529 132 C 525 131, 522 128, 521 126 Z" fill="#2b2b2b"/>
-      <!-- safety helmet -->
-      <path d="M496 111 C 496 92, 528 92, 528 111 Z" fill="#ffd60a" stroke="#e0a800" stroke-width="1.2"/>
-      <rect x="492" y="109" width="40" height="5" rx="2.5" fill="#ffc300"/>
-      <path d="M512 96 L 512 109" stroke="#e0a800" stroke-width="2.4" stroke-linecap="round"/>
-    </g>
-    <!-- hammer, gripped at the wing tip -->
-    <g class="hammer">
-      <rect x="520" y="146" width="30" height="5" rx="2" fill="#7a4f2a" transform="rotate(-8 522 150)"/>
-      <rect x="546" y="138" width="9" height="20" rx="2" fill="#94a3b8" transform="rotate(-8 522 150)"/>
-    </g>
-  </g>
-  </g>
+  </g></g>
   <text x="28" y="48" font-size="26" font-weight="700" fill="#f1faee">Janus</text>
   <rect x="115" y="28" width="136" height="24" rx="12" fill="#e63946" fill-opacity=".15" stroke="#e63946" stroke-opacity=".7"/>
   <circle class="dot" cx="127" cy="40" r="4" fill="#e63946"/>
