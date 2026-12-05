@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 262" width="1120" height="262" role="img" aria-label="Contribution streak: 6 day current streak, 9 day longest streak, 344 total contributions">
+<style>
+  text { font-family: "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif; }
+  .big { font-size: 40px; font-weight: 700; fill: #1b4332; }
+  .lbl { font-size: 16px; fill: #2d6a4f; }
+  .sub { font-size: 13px; fill: #52796f; }
+  .ring { stroke-dasharray: 360; stroke-dashoffset: 360; animation: draw 1.4s ease-out .2s forwards; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  .wobble { transform-box: fill-box; transform-origin: 50% 100%; animation: wobble 2.4s ease-in-out infinite; }
+  @keyframes wobble { 0%,60%,100% { transform: rotate(0); } 70% { transform: rotate(-6deg); } 80% { transform: rotate(6deg); } 90% { transform: rotate(-3deg); } }
+</style>
+<rect x=".5" y=".5" width="1119" height="261" rx="14" fill="#f3faf5" stroke="#74c69d" stroke-opacity=".6"/>
+<line x1="373.3333333333333" y1="34" x2="373.3333333333333" y2="190" stroke="#cde8d6"/>
+<line x1="746.6666666666666" y1="34" x2="746.6666666666666" y2="190" stroke="#cde8d6"/>
+
+<g text-anchor="middle">
+  <text x="186.66666666666666" y="96" class="big">344</text>
+  <text x="186.66666666666666" y="126" class="lbl">Total contributions</text>
+  <text x="186.66666666666666" y="150" class="sub">Jul 3, 2025 – Present</text>
+
+  <g class="">
+    <path d="M560.0 36 C 600.0 36, 610.0 84, 608.0 100 C 605.0 128, 586.0 140, 560.0 140 C 534.0 140, 515.0 128, 512.0 100 C 510.0 84, 520.0 36, 560.0 36 Z" fill="#fffaf0" fill-opacity=".06"/>
+    <path class="ring" d="M560.0 36 C 600.0 36, 610.0 84, 608.0 100 C 605.0 128, 586.0 140, 560.0 140 C 534.0 140, 515.0 128, 512.0 100 C 510.0 84, 520.0 36, 560.0 36 Z" fill="none" stroke="#d62839" stroke-width="5" stroke-linecap="round"/>
+    <text x="560.0" y="102" class="big">6</text>
+  </g>
+  <text x="560.0" y="168" class="lbl" style="font-weight:700;fill:#b7791f">Current streak</text>
+  <text x="560.0" y="190" class="sub">Nov 30 – Dec 5</text>
+
+  <text x="933.3333333333334" y="96" class="big">9</text>
+  <text x="933.3333333333334" y="126" class="lbl">Longest streak</text>
+  <text x="933.3333333333334" y="150" class="sub">Nov 24, 2025 – Dec 2, 2025</text>
+</g>
+
+<rect x="434.3" y="204" width="251.4" height="26" rx="13" fill="#e4f3ea" stroke="#2d6a4f" stroke-opacity=".7"/>
+<text x="560.0" y="222" text-anchor="middle" style="font-size:13px;font-weight:600;fill:#2d6a4f">🐣 Hatched today: streak is safe</text>
+<text x="1102" y="250" text-anchor="end" class="sub" style="font-size:11px">Updated Dec 5 · 3:28 PM ET · refreshes hourly</text>
+</svg>
